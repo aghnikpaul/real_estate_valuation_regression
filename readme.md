@@ -1,7 +1,7 @@
 # Real Estate Price Prediction 
 
 A compact end-to-end regression project that predicts house price per unit area from location and property features, comparing three models and a stacking ensemble.
-
+1
 ## Problem Statement
 Given a property's age, distance to the nearest MRT (metro) station, number of nearby convenience stores, and coordinates, predict its price per unit area. Accurate valuation supports pricing advice, investment screening, and neighborhood comparison.
 
