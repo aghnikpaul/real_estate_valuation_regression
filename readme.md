@@ -3,7 +3,7 @@
 A compact end-to-end regression project that predicts house price per unit area from location and property features, comparing three models and a stacking ensemble.
 
 ## Problem Statement
-Given a property's age, distance to the nearest MRT (metro) station, number of nearby convenience stores, and coordinates, predict its price per unit area. Accurate valuation supports pricing advice, investment screening, and neighborhood comparison.
+Given a property's age, distance to the nearest MRT (metro) station, number of nearby convenience stores, and coordinates, predict its price per unit area. Accurate valuation supports pricing advice, investment screening, and neighborhood comparison.mm
 
 ## Dataset
 - **Source:** [UCI Machine Learning Repository, Real Estate Valuation (ID 477)](https://archive.ics.uci.edu/dataset/477/real+estate+valuation+data+set)
